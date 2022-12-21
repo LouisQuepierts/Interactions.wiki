@@ -52,6 +52,8 @@
   ```
 
 - ## Block  
+  - #### PlayerBlock
+  - #### TargetBlock
   **Description**:  
   
 
@@ -105,6 +107,8 @@
   ```
 
 - ## Damage  
+  - #### AttackDamage
+  - #### RecieveDamage
   **Description**:  
   
 
@@ -121,6 +125,8 @@
   ```
 
 - ## Effects  
+  - #### PlayerEffects
+  - #### TargetEffects
   **Description**:  
   
 
@@ -133,20 +139,22 @@
   ```
 
 - ## EffectsInfo  
+  - #### PlayerEffectsInfo
+  - #### TargetEffectsInfo
   **Description**:  
   
 
   **Branches**:  
   - `effectInfo:`  
-    - `effectType: <String>` - 
-      - `amplifierThreshold:`  
-        - `amount: <Number>` - 
-        - `smaller: <Boolean>` - 
-        - `equal: <Boolean>` - 
-      - `durationThreshold:`  
-        - `amount: <Number>` - 
-        - `smaller: <Boolean>` - 
-        - `equal: <Boolean>` - 
+  - `effectType: <String>` - 
+    - `amplifierThreshold:`  
+      - `amount: <Number>` - 
+      - `smaller: <Boolean>` - 
+      - `equal: <Boolean>` - 
+    - `durationThreshold:`  
+      - `amount: <Number>` - 
+      - `smaller: <Boolean>` - 
+      - `equal: <Boolean>` - 
   
   **Example**:  
   ``` yml
@@ -154,6 +162,8 @@
   ```
 
 - ## EntityType  
+  - #### AttackerEntityType
+  - #### TargetEntityType
   **Description**:  
   
 
@@ -166,6 +176,8 @@
   ```
 
 - ## Health  
+  - #### PlayerHealth
+  - #### TargetHealth
   **Description**:  
   
 
@@ -207,6 +219,9 @@
   ```
 
 - ## RidingEntityType  
+  - #### AttackerRidingEntityType
+  - #### PlayerRidingEntityType
+  - #### TargetRidingEntityType
   **Description**:  
   
 
