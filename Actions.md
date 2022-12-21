@@ -1,11 +1,11 @@
 # Overview
 - [ApplyDamage](#applydamage)
 - [BlockDrop](#blockdrop)
-- [AttackDamageManipulate](#attackdamagemanipulate)
-- [RecieveDamageManipulate](#recievedamagemanipulate)
+- [DamageManipulate](#damagemanipulate)
+  - [AttackDamageManipulate](#attackdamagemanipulate)
+  - [RecieveDamageManipulate](#recievedamagemanipulate)
 - [DurabilityManipulate](#recievedamagemanipulate)
-- [PlayerFoodLevelManipulate](#playerfoodlevelmanipulate)
-- [TargetFoodLevelManipulate](#targetfoodlevelmanipulate)
+- [FoodLevelManipulate](#foodlevelmanipulate)
 - [GiveItem](#giveitem)
 - [GivePlayerEffects](#giveplayereffects)
 - [RemovePlayerEffects](#removeplayereffects)
@@ -49,11 +49,29 @@
     isSet: false
   ```
 
-- ## AttackDamageManipulate
-- ## RecieveDamageManipulate
+- ## DamageManipulate
+  - #### AttackDamageManipulate
+  - #### RecieveDamageManipulate
+  **Description**:  
+  Add amount to result damage. 
+
+  **Branches**:  
+  - `amount: <Number>` - Amount that will be add.
+  - `percentage: <Boolean>` - Should base on the damage
+
+  **Example:**  
+  ``` yml
+  AttackDamageManipulate:
+    amount: 1.0d
+    percentage: false
+
+  RecieveDamageManipulate:
+    amount: 1.0d
+    percentage: false
+  ```
+
 - ## DurabilityManipulate
-- ## PlayerFoodLevelManipulate
-- ## TargetFoodLevelManipulate
+- ## FoodLevelManipulate
 - ## GiveItem
 - ## GivePlayerEffects
 - ## RemovePlayerEffects
