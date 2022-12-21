@@ -1,4 +1,4 @@
-- /its reload  
+- `/its reload`
   Reload all the config under plugins/Interactions
 
 - /its actions  
