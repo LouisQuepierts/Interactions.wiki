@@ -53,34 +53,3 @@ action_GiveItem:
     item: STRING
     amount: NUMBER
 ```
-
----
-
-# Actions
-## Overview
-- [ApplyDamage](#applydamage)
-- BlockDrop
-- AttackDamageManipulate
-- RecieveDamageManipulate
-- DurabilityManipulate
-- PlayerFoodLevelManipulate
-- TargetFoodLevelManipulate
-- GiveItem
-- GivePlayerEffects
-- RemovePlayerEffects
-- VarManipulate
-- VarNumberManipulate
-
-## Detail
-- ### ApplyDamage
-### BlockDrop
-### AttackDamageManipulate
-### RecieveDamageManipulate
-### DurabilityManipulate
-### PlayerFoodLevelManipulate
-### TargetFoodLevelManipulate
-### GiveItem
-### GivePlayerEffects
-### RemovePlayerEffects
-### VarManipulate
-### VarNumberManipulate
