@@ -72,15 +72,15 @@ action_GiveItem:
 - VarNumberManipulate
 
 ## Detail
-- ApplyDamage
-- BlockDrop
-- AttackDamageManipulate
-- RecieveDamageManipulate
-- DurabilityManipulate
-- PlayerFoodLevelManipulate
-- TargetFoodLevelManipulate
-- GiveItem
-- GivePlayerEffects
-- RemovePlayerEffects
-- VarManipulate
-- VarNumberManipulate
+### ApplyDamage
+### BlockDrop
+### AttackDamageManipulate
+### RecieveDamageManipulate
+### DurabilityManipulate
+### PlayerFoodLevelManipulate
+### TargetFoodLevelManipulate
+### GiveItem
+### GivePlayerEffects
+### RemovePlayerEffects
+### VarManipulate
+### VarNumberManipulate
