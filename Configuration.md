@@ -58,7 +58,7 @@ action_GiveItem:
 
 # Actions
 ## Overview
-- ApplyDamage
+- [ApplyDamage](https://github.com/LouisQuepierts/Interactions/wiki/Configuration#applydamage)
 - BlockDrop
 - AttackDamageManipulate
 - RecieveDamageManipulate
