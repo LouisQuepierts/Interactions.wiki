@@ -1,1 +1,1 @@
-Welcome to the Interactions wiki!
+This is the wiki helps you to configuring the plugin.
