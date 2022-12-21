@@ -41,8 +41,12 @@ actions:
 - Boolean
 
 When you use command `/its action <Name>` or `/its condition <Name>` to inquire the entry structure, the data type will show before branches.  
-**Example**:
-```
 
+**Example**:  `/its action GiveItem`
+``` yml
+action_GiveItem:
+  itemStack:
+    item: STRING
+    amount: NUMBER
 ```
  
