@@ -58,7 +58,7 @@ action_GiveItem:
 
 # Actions
 ## Overview
-- [ApplyDamage](https://github.com/LouisQuepierts/Interactions/wiki/Configuration#applydamage)
+- [ApplyDamage](#applydamage)
 - BlockDrop
 - AttackDamageManipulate
 - RecieveDamageManipulate
@@ -72,7 +72,7 @@ action_GiveItem:
 - VarNumberManipulate
 
 ## Detail
-### ApplyDamage
+- ### ApplyDamage
 ### BlockDrop
 ### AttackDamageManipulate
 ### RecieveDamageManipulate
