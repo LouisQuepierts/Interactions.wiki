@@ -1,8 +1,10 @@
-### Path
+# Path
 **All configuration files need to be in the following paths:**  
 `server/plugins/Interactions/config/.`
 
-### Config Structure
+---
+
+# Config Structure
 **Each config needs to contain at least one of the following sections:**
 - announcements
 - actions
@@ -34,7 +36,9 @@ actions:
         key_3: value
 ```
 
-### Basic Data Types
+---
+
+# Basic Data Types
 **The basic data types in the config are divided into the following three types:**  
 - String
 - Number
@@ -49,4 +53,20 @@ action_GiveItem:
     item: STRING
     amount: NUMBER
 ```
- 
+
+---
+
+# Actions
+## Overview
+  - ApplyDamage
+  - BlockDrop
+  - AttackDamageManipulate
+  - RecieveDamageManipulate
+  - DurabilityManipulate
+  - PlayerFoodLevelManipulate
+  - TargetFoodLevelManipulate
+  - GiveItem
+  - GivePlayerEffects
+  - RemovePlayerEffects
+  - VarManipulate
+  - VarNumberManipulate
