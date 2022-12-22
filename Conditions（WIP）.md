@@ -37,32 +37,37 @@
 
 - ## Biome  
   **Description**:  
-  
+  Whether the offset position is the specified biome.
 
   **Branches**:  
-  - `biome: <String>` - 
-  - `vector:`  
-    - `x: <Number>` - 
-    - `y: <Number>` - 
-    - `z: <Number>` - 
+  - `biome: <String>` - Biome Name.  
+  - `vector:` - Offset Position.
+    - `x: <Number>`  
+    - `y: <Number>`  
+    - `z: <Number>`  
   
   **Example**:  
   ``` yml
-  
+  Biome:
+    biome: OCEAN
+    vector:
+      x: 3
+      y: 0
+      z: 6
   ```
 
 - ## Block  
   - #### PlayerBlock
   - #### TargetBlock
   **Description**:  
-  
+  Whether the block in the offset position is the specified type.
 
   **Branches**:  
-  - `block: <String>` - 
-  - `vector:`  
-    - `x: <Number>` - 
-    - `y: <Number>` - 
-    - `z: <Number>` - 
+  - `block: <String>` - Block Type.
+  - `vector:` - Offset Position.
+    - `x: <Number>`  
+    - `y: <Number>`  
+    - `z: <Number>`  
   
   **Example**:  
   ``` yml
