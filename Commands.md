@@ -1,14 +1,23 @@
-- `/its reload`  
+- #### `/its reload`  
   **Description:**  
   Reload all the config under plugins/Interactions
 
-- `/its actions`  
+  **Permission:**  
+  `interactions.command`  
+
+- #### `/its actions`  
   **Description:**  
   List all the Actions
 
-- `/its action <Name>`  
+  **Permission:**  
+  `interactions.command`  
+
+- #### `/its action <Name>`  
   **Description:**  
   Show this action's config structure  
+
+  **Permission:**  
+  `interactions.command`  
 
   **Arguments:**
   - `<Name>` - The id of the Action you want to query  
@@ -18,11 +27,14 @@
   /its action GiveItem
   ```  
 
-- `/its conditions`  
+- #### `/its conditions`  
   **Description:**  
   List all the Conditions
 
-- `/its condition <ConditionName>`  
+  **Permission:**  
+  `interactions.command`  
+
+- #### `/its condition <ConditionName>`  
   **Description:**  
   Show this condition's config structure
 
